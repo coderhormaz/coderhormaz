@@ -7,7 +7,7 @@
 **Building intelligent software with AI, modern web technologies, and decentralized infrastructure.**
 
 <p>
-  <a href="https://hormazdaruwala.vercel.app">
+  <a href="https://github.com/coderhormaz/Portfolio">
     <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
   <a href="mailto:hormazdaruwala86@gmail.com">
@@ -195,7 +195,7 @@ I enjoy building products where thoughtful design, intelligent software, and sca
 
 ## 🤝 Let's Connect
 
-<a href="https://hormaz.vercel.app">🌐 Portfolio</a> •
+<a href="https://github.com/coderhormaz/Portfolio">🌐 Portfolio</a> •
 <a href="mailto:hormazdaruwala86@gmail.com">📧 Email</a> •
 <a href="https://linkedin.com/in/hormazdaruwala">💼 LinkedIn</a>
 
