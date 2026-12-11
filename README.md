@@ -7,8 +7,8 @@
 **Building intelligent software with AI, modern web technologies, and decentralized infrastructure.**
 
 <p>
-  <a href="hormazdaruwala.com">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+  <a href="https://hormazdaruwala.com">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge"/>
   </a>
   <a href="mailto:hormazdaruwala86@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
