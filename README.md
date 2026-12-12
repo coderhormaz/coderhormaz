@@ -195,7 +195,7 @@ I enjoy building products where thoughtful design, intelligent software, and sca
 
 ## 🤝 Let's Connect
 
-<a href="https://github.com/coderhormaz/Portfolio">🌐 Portfolio</a> •
+<a href="https://hormazdaruwala.com">🌐 Portfolio</a> •
 <a href="mailto:hormazdaruwala86@gmail.com">📧 Email</a> •
 <a href="https://linkedin.com/in/hormazdaruwala">💼 LinkedIn</a>
 
